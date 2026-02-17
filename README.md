@@ -26,7 +26,7 @@ Proper ticket based work, scrum or something similiar!
 
 Nice to have:
 
-Self education time on company Time! 
+Self education time during company Time! 
 
 
 <!--
