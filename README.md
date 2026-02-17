@@ -3,10 +3,12 @@
 ### About me! 
 ![](wisam.jpg)
 --
-__Hi__ My name is Wisam Petros Odish, I am a father of **two** beautiful kids, my oldest one, a girl named Kiara and my youngest one, a boy named Keanu. 
+__Hi__ My name is Wisam Petros Odish. 
 
-I'v currently finished up my Python backend developer at DCI.
-My background is in 3D art and Level Design for Mobile and Console/PC Games.
+I'm a Freelance backend (Python) developer, with experience in Frontend design (HTML, CSS).
+As a developer, I've developed experience in Flask (chatbot https://wirrexx.pythonanywhere.com/) and Django (WIP).
+As 3D artist who pivoted to Programming, I've had the beautiful experience of learning and working in Agile, Solo and with Externals. 
+Beauty of being in the IT-world is having the diversity of wearing multiple hats and meeting likeminded people! 
 
 As I mentioned with my background as a 3D artist in the game industry, I would love to create tools that artist can make use off! Here are some of the stuff I am allowed to show from my experience [Portfolio](https://www.artstation.com/wirrexx/albums/all).
 
