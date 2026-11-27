@@ -5,28 +5,24 @@
 --
 __Hi__ My name is Wisam Petros Odish. 
 
-I'm a Freelance backend (Python) developer, with experience in Frontend design (HTML, CSS).
-As a developer, I've developed experience in Flask (chatbot https://wirrexx.pythonanywhere.com/) and Django (WIP).
-As 3D artist who pivoted to Programming, I've had the beautiful experience of learning and working in Agile, Solo and with Externals. 
-Beauty of being in the IT-world is having the diversity of wearing multiple hats and meeting likeminded people! 
+I'm a 3D Artist with a background in the game industry and a growing passion for programming. 
+My experience in 3D art, combined with my knowledge of C#, Python, and game development, allows me to approach projects from both an artistic and technical perspective. 
 
-As I mentioned with my background as a 3D artist in the game industry, I would love to create tools that artist can make use off! Here are some of the stuff I am allowed to show from my experience [Portfolio](https://www.artstation.com/wirrexx/albums/all).
+I enjoy creating immersive environments, detailed props, and visually engaging worlds.
+Alongside my artistic work, I've been developing my programming skills, with a particular interest in C#, game mechanics, and my goal is to bridge the gap between programmers and artists with tools I want to build that help artists improve their workflows. 
 
-But with my newly learned coding skills I am going to take the opportunity to create Plugins for the tools that i daily use (Automation). 
+### 3D art & Game Development!
 
-During my **freetime**, you will find me in the gym, watching sports, playing games or ***spending my time with my kids and fiancée!***
+My background in the game industry has given me experience working in Agile teams, independently, and alongside external collaborations. I understand the creative and technical challenges of bringing game assets from concept to production. 
+I'm especially interested in the intersection of art and programming: creating tools, automating repetitive tasks, and developing systems that make the creative process more efficient. 
 
-Who are you?
+You can find some of my 3D art at:
 
-Someone that wants to evolve just like me. 
+https://polycount.com/discussion/235418/why-i-failed-in-the-gaming-industry-also-artdump-eyy <br>
+https://artstation.com/wirrexx
 
-Someone who is willing to grow continuily.
 
-Proper ticket based work, scrum or something similiar!
 
-Nice to have:
-
-Self education time during company Time! 
 
 
 <!--
